@@ -14,6 +14,12 @@ export let ingredients = {
     "short-text": "lemon juice",
     "tags": ["lemon"]
   },
+    "juice-yuzu": {
+    "text": "yuzu (japanese citrus fruit) juice",
+    "hint": "",
+    "short-text": "yuzu juice",
+    "tags": ["yuzu", "citrus"]
+  },
   "juice-orange": {
     "text": "freshly squeezed orange juice",
     "hint": "",
@@ -55,6 +61,12 @@ export let ingredients = {
     "hint": "",
     "short-text": "",
     "tags": ["mango"]
+  },
+  "juice-peach": {
+    "text": "peach juice",
+    "hint": "",
+    "short-text": "",
+    "tags": ["peach"]
   },
   "juice-cranberry": {
     "text": "cranberry juice",
@@ -2630,6 +2642,25 @@ export let cocktails = {
   "tags": ["green"],
   "summary": "Tart, fruity, sweet, non-alcoholic refreshment with a vibrant green color"
 
+},
+
+"yuzukuzi": {
+  "name": "Yuzu-kuzi",
+  "ingredients": {
+    "syrup-blue-curacao": "30ml",
+    "juice-yuzu": "20ml",
+    "juice-peach": "60ml"
+  },
+  "glass": "highball",
+  "ice-method": "cubes",
+  "ice-glass": "none",
+  "method": "shake",
+  "tags": ["green","exotic","japan"],
+  "summary": "Yuzu, peach, orange, refreshing",
+  "special-ingredients": {
+    "soda": "fill"
+  },
+  "note": "Recommend serving with a straw. Swap in blue-cura\u00e7ao liquor or peach schnapps for a boozy twist"
 }
 
 }

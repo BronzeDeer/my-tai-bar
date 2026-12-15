@@ -322,6 +322,9 @@ export let tags = {
         "top-notch-volcano",
         "you-and-me"
     ],
+    "citrus": [
+        "yuzukuzi"
+    ],
     "classical": [
         "margarita",
         "martini",
@@ -483,7 +486,8 @@ export let tags = {
         "scorpion-bowl",
         "skull-n-bones",
         "trade-winds",
-        "tropical champagne"
+        "tropical champagne",
+        "yuzukuzi"
     ],
     "extravagant": [
         "tropical champagne"
@@ -611,7 +615,8 @@ export let tags = {
         "donn-day"
     ],
     "green": [
-        "green-sunshine"
+        "green-sunshine",
+        "yuzukuzi"
     ],
     "heavy-cream": [
         "chocolate-whip",
@@ -670,6 +675,9 @@ export let tags = {
         "nectar-hades",
         "puka-punch",
         "tiki-bowl"
+    ],
+    "japan": [
+        "yuzukuzi"
     ],
     "juice-apple-cloudy": [
         "apple-pie",
@@ -784,6 +792,9 @@ export let tags = {
         "solero",
         "touchdown"
     ],
+    "juice-peach": [
+        "yuzukuzi"
+    ],
     "juice-pineapple": [
         "chartreuse-swizzle",
         "colada-blue",
@@ -805,6 +816,9 @@ export let tags = {
     "juice-tangerine": [
         "m-one",
         "pain-killada"
+    ],
+    "juice-yuzu": [
+        "yuzukuzi"
     ],
     "lemon": [
         "amaretto-sour",
@@ -1064,7 +1078,8 @@ export let tags = {
         "water-lilly",
         "whiskey-sour",
         "white-lady",
-        "you-and-me"
+        "you-and-me",
+        "yuzukuzi"
     ],
     "non-alcoholic": [
         "almonade",
@@ -1075,7 +1090,8 @@ export let tags = {
         "key-lime-pie",
         "mandala",
         "melody",
-        "virgin-amaretto-sour"
+        "virgin-amaretto-sour",
+        "yuzukuzi"
     ],
     "not-vegan": [
         "eureka-punch",
@@ -1115,7 +1131,8 @@ export let tags = {
         "tiki-bowl",
         "tropical champagne",
         "virgin-amaretto-sour",
-        "water-lilly"
+        "water-lilly",
+        "yuzukuzi"
     ],
     "overproof": [
         "chocolate-whip",
@@ -1157,7 +1174,8 @@ export let tags = {
         "pornstar-martini"
     ],
     "peach": [
-        "gin-peach-mint"
+        "gin-peach-mint",
+        "yuzukuzi"
     ],
     "peach-slice": [
         "gin-peach-mint"
@@ -1491,7 +1509,8 @@ export let tags = {
         "virgin-amaretto-sour"
     ],
     "syrup-blue-curacao": [
-        "green-sunshine"
+        "green-sunshine",
+        "yuzukuzi"
     ],
     "syrup-chocolate": [
         "melody"
@@ -1698,7 +1717,8 @@ export let tags = {
         "water-lilly",
         "whiskey-sour",
         "white-lady",
-        "you-and-me"
+        "you-and-me",
+        "yuzukuzi"
     ],
     "vermouth": [
         "americano",
@@ -1825,6 +1845,9 @@ export let tags = {
     ],
     "wray-nephew-overproof": [
         "mai-tai"
+    ],
+    "yuzu": [
+        "yuzukuzi"
     ]
 };
 export let reverse_tags = {
@@ -3504,5 +3527,20 @@ export let reverse_tags = {
         "walnut",
         "whiskey",
         "whiskey-rye"
+    ],
+    "yuzukuzi": [
+        "citrus",
+        "exotic",
+        "green",
+        "japan",
+        "juice-peach",
+        "juice-yuzu",
+        "no-milk",
+        "non-alcoholic",
+        "orange",
+        "peach",
+        "syrup-blue-curacao",
+        "vegan",
+        "yuzu"
     ]
 };
